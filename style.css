@@ -1,0 +1,232 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+    background-color: #D5FF40;
+}
+main{
+    background-color:#D5FF40;
+    height: 100%;
+    width: 100%;
+}
+nav{
+    padding:45px 80px;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+}
+#part2{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:90px;
+}
+nav h2{
+        font-size:25px;
+        font-weight:550;
+}
+nav a{
+    font-size:25px;
+    font-weight:100;
+    color:#514e4e;
+    text-decoration:none;
+}
+section{
+    padding: 30px 80px;
+}
+.hero1{
+    display:flex;
+    align-items:flex-start;
+    justify-content:flex-start;
+
+}
+.hero1 h1{
+    text-transform:uppercase;
+    font-size:200px;
+    font-weight: 900;
+    line-height: 100px;
+    font-family:Black Ops One,sans-serif;
+    border: 2px solid rgb(165, 185, 86);
+    margin-top:20px;
+}
+.hero1 .video{
+    width:350px;
+    height:80px;
+    background-image:url(https://plus.unsplash.com/premium_photo-1699294677132-79edd5ae29d0?w=1000&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D);
+    background-size: cover;
+    border-radius:40px;
+    display:flex;
+    align-items:flex-start;
+    justify-content:flex-start;
+    padding:10px 20px;
+    border:2px solid rgb(165, 185, 86);
+    margin-left:80px;
+    margin-top:20px;
+}
+.hero1 .video .play{
+    background-color:black;
+    border-radius:50%;
+    border:2px dotted #D5FF40;
+    width: 40px;
+    height: 40px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+.play .ri-play-large-fill{
+    font-size:20px;
+    color: #D5FF40;;
+    border:2px solid #bff307;
+    border-radius:50%;
+}
+.hero2{
+    display: flex;
+    align-items: flex-start;
+    justify-content: flex-start;
+    margin-top: 70px;
+}
+.hero2 h1{
+        text-transform:uppercase;
+        font-size:200px;
+        font-weight: 900;
+        line-height: 100px;
+        font-family: Black Ops One,sans-serif;
+        border: 2px solid rgb(165, 185, 86);
+        margin-top:20px;
+}
+.hero2 p{
+    font-size:20px;
+    color:#514e4e;
+    margin-left:130px;
+    width:500px;
+    margin-top:20px;
+    font-family: 'Open Sans', sans-serif;
+}
+.content{
+    display:flex;
+    align-items:flex-start;
+    justify-content:flex-start;
+    gap:50px;
+}
+.content .content1{
+    width:300px;
+    height:50px;
+    border:2px solid rgb(165, 185, 86);
+    border-radius:50px;
+    margin-top:50px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+.content .ri-global-line{
+    font-size:30px;
+    color:rgb(102, 106, 108);
+    margin-right:10px;
+}
+.content .ri-vip-crown-line {
+    font-size: 30px;
+    color: rgb(102, 106, 108);
+    margin-right: 10px;
+}
+.content .content2 {
+    width: 300px;
+    height: 50px;
+    border: 2px solid rgb(165, 185, 86);
+    border-radius: 50px;
+    margin-top: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.content .line{
+    height: 1px;
+    margin-top: 70px;
+    flex:1;
+    background-color: rgb(165, 185, 86);
+}
+.content .circle{
+    display :flex;
+    align-items: flex-start;
+    margin-left:-20px;
+}
+.content .circle1{
+    border:2px solid rgb(165, 185, 86);
+    width:30px;
+    height:30px;
+    border-radius:15px;
+    margin-top: 55px;
+}
+.content .circle2 {
+    border: 2px solid rgb(165, 185, 86);
+    width: 30px;
+    height: 30px;
+    border-radius: 15px;
+    margin-top: 55px;
+    margin-left:-10px;
+}
+.content .circle3 {
+    border: 2px solid rgb(165, 185, 86);
+    width: 30px;
+    height: 30px;
+    border-radius: 15px;
+    margin-top: 55px;
+    margin-left: -10px;
+}
+.image{
+    display:flex;
+    align-items: flex-start;
+    justify-content:right;
+    margin-top:30px;
+    width:100%;
+    height:500px;
+    background-image: url(https://tse2.mm.bing.net/th/id/OIP.4KmknP0kyOatW5Tmyrq0UwHaEo?r=0&pid=Api&h=220&P=0);
+    background-size: cover;
+    background-position:center;
+    margin-right:80px;
+    border-radius: 70px 70px 0px 0px;
+    border: 2px dotted rgb(165, 185, 86);
+}
+.image .arrow{
+    background-color: black;
+    width:120px;
+    height:120px;
+    border-radius:50%;
+    margin:-20px 30px 30px;
+    border:2px dotted rgb(165, 185, 86);
+    display:flex;
+    align-items: center;
+    justify-content: center;
+}
+.arrow .ri-arrow-right-up-fill{
+    background-color: #D5FF40;
+    font-size: 80px;
+    border-radius:50%;
+    border:2px dotted black;
+}
+main .footer{
+    background-color: black;
+    width:100%;
+    height:100px;
+    color: #D5FF40;
+    padding:30px 80px;
+    display:flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    margin:-30px -30px -30px 0px;
+    border: 2px dotted rgb(138, 163, 76);
+    border-radius:10px 10px 0px 0px;
+}
+.footer h1{
+    font-family: Black Ops One;
+        text-transform: uppercase;
+        font-size: 50px;
+}
+.footer .ri-shining-fill{
+    margin-top:20px;
+    font-size:30px;
+}
